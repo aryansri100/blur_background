@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blurred Background Pop-up</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+    <div class="container">
+        <div class="welcome">
+            <h1>Welcome to our website</h1>
+            <button class="join">Click to Join</button>
+        </div>
+    </div>
+
+    <!-- overlay sits above everything -->
+    <div class="overlay"></div>
+
+    <!-- popup -->
+    <div class="popup">
+        <div class="offer">
+            <h4>20% OFF Offer</h4>
+            <i class="fa-solid fa-x"></i>
+        </div>
+        <div class="email">
+            <p>Your Email</p>
+            <input class="email-input" placeholder="Enter Your Email">
+        </div>
+        <button class="join-email">JOIN</button>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
